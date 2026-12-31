@@ -1,0 +1,5 @@
+Input: inputs/synthetic-range-boundaries.csv
+Simulator: ../task-2/simulate.py
+Expected: exit 0 | ACCEPT: 24 readings, 10 NORMAL, 14 ALERT | missing=none; out_of_range=none
+Observed: exit 0 | ACCEPT: 24 readings, 10 NORMAL, 14 ALERT | missing=none; out_of_range=none
+Result: PASS
