@@ -1,0 +1,2 @@
+sample_id,timestamp,sensor,value,threshold,status
+SAMPLE-9001,2026-01-02T00:00:00Z,humidity,60,60,open
