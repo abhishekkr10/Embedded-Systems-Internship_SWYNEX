@@ -1,0 +1,5 @@
+Input: inputs/practice-data.csv
+Simulator: ../task-2/simulate.py
+Expected: exit 0 | ACCEPT: 24 readings, 11 NORMAL, 13 ALERT | missing=none; out_of_range=none | Task 2 output matches
+Observed: exit 0 | ACCEPT: 24 readings, 11 NORMAL, 13 ALERT | missing=none; out_of_range=none | Task 2 output matches
+Result: PASS
