@@ -1,0 +1,4 @@
+Command: python -B simulate.py inputs/synthetic-invalid.csv --output <temporary result.csv>
+Expected: exit 1 | REJECT: line 2: unsupported sensor 'humidity' | no output produced
+Observed: exit 1 | REJECT: line 2: unsupported sensor 'humidity' | no output produced
+Result: PASS
