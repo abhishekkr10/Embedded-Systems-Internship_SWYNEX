@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,exit 0 | ACCEPT: 24 valid record(s),exit 0 | ACCEPT: 24 valid record(s),PASS,evidence/T01.txt
+T02,Missing or empty input,exit 1 | REJECT: no data rows after header,exit 1 | REJECT: no data rows after header,PASS,evidence/T02.txt
+T03,Constraint violation,exit 1 | REJECT: line 2: unsupported sensor 'humidity',exit 1 | REJECT: line 2: unsupported sensor 'humidity',PASS,evidence/T03.txt
