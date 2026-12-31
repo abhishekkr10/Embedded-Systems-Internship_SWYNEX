@@ -1,0 +1,5 @@
+Input: inputs/synthetic-empty.csv
+Simulator: ../task-2/simulate.py
+Expected: exit 1 | REJECT: no data rows after header | no output
+Observed: exit 1 | REJECT: no data rows after header | no output
+Result: PASS
