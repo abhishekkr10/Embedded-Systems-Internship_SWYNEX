@@ -1,0 +1,5 @@
+Input: inputs/synthetic-out-of-range.csv
+Simulator: ../task-2/simulate.py
+Expected: exit 0 | ACCEPT: 24 readings, 11 NORMAL, 13 ALERT | missing=none; out_of_range=SAMPLE-0001=100.01 V, SAMPLE-0003=-0.01 degC
+Observed: exit 0 | ACCEPT: 24 readings, 11 NORMAL, 13 ALERT | missing=none; out_of_range=SAMPLE-0001=100.01 V, SAMPLE-0003=-0.01 degC
+Result: PASS
