@@ -1,0 +1,5 @@
+Input: inputs/synthetic-missing-value.csv
+Simulator: ../task-2/simulate.py
+Expected: exit 1 | REJECT: line 2: missing value | no output
+Observed: exit 1 | REJECT: line 2: missing value | no output
+Result: PASS
