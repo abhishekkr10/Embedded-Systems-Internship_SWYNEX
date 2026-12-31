@@ -1,0 +1,5 @@
+Input: inputs/synthetic-missing-sample.csv
+Simulator: ../task-2/simulate.py
+Expected: exit 0 | ACCEPT: 23 readings, 11 NORMAL, 12 ALERT | missing=SAMPLE-0003; out_of_range=none
+Observed: exit 0 | ACCEPT: 23 readings, 11 NORMAL, 12 ALERT | missing=SAMPLE-0003; out_of_range=none
+Result: PASS
