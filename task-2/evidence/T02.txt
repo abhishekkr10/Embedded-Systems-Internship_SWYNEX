@@ -1,0 +1,4 @@
+Command: python -B simulate.py inputs/synthetic-empty.csv --output <temporary result.csv>
+Expected: exit 1 | REJECT: no data rows after header | no output produced
+Observed: exit 1 | REJECT: no data rows after header | no output produced
+Result: PASS
