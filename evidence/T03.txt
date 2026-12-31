@@ -1,0 +1,4 @@
+Command: python -B validate.py inputs/synthetic-unsupported-sensor.csv
+Exit code: 1
+Output:
+REJECT: line 2: unsupported sensor 'humidity'
