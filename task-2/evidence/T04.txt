@@ -1,0 +1,4 @@
+Command: python -B simulate.py inputs/synthetic-boundary.csv --output <temporary result.csv>
+Expected: exit 0 | ACCEPT: 3 readings, 1 NORMAL, 2 ALERT | alert IDs=SAMPLE-9002,SAMPLE-9003; input fields and units correct=True
+Observed: exit 0 | ACCEPT: 3 readings, 1 NORMAL, 2 ALERT | alert IDs=SAMPLE-9002,SAMPLE-9003; input fields and units correct=True
+Result: PASS
