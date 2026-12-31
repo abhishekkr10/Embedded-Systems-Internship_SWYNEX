@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"exit 0 | ACCEPT: 24 readings, 11 NORMAL, 13 ALERT | missing=none; out_of_range=none | Task 2 output matches","exit 0 | ACCEPT: 24 readings, 11 NORMAL, 13 ALERT | missing=none; out_of_range=none | Task 2 output matches",PASS,evidence/T01.txt
+T02,Empty input,exit 1 | REJECT: no data rows after header | no output,exit 1 | REJECT: no data rows after header | no output,PASS,evidence/T02.txt
+T03,Out-of-range readings,"exit 0 | ACCEPT: 24 readings, 11 NORMAL, 13 ALERT | missing=none; out_of_range=SAMPLE-0001=100.01 V, SAMPLE-0003=-0.01 degC","exit 0 | ACCEPT: 24 readings, 11 NORMAL, 13 ALERT | missing=none; out_of_range=SAMPLE-0001=100.01 V, SAMPLE-0003=-0.01 degC",PASS,evidence/T03.txt
+T04,Missing sample row,"exit 0 | ACCEPT: 23 readings, 11 NORMAL, 12 ALERT | missing=SAMPLE-0003; out_of_range=none","exit 0 | ACCEPT: 23 readings, 11 NORMAL, 12 ALERT | missing=SAMPLE-0003; out_of_range=none",PASS,evidence/T04.txt
+T05,Missing reading value,exit 1 | REJECT: line 2: missing value | no output,exit 1 | REJECT: line 2: missing value | no output,PASS,evidence/T05.txt
+T06,Inclusive range boundaries,"exit 0 | ACCEPT: 24 readings, 10 NORMAL, 14 ALERT | missing=none; out_of_range=none","exit 0 | ACCEPT: 24 readings, 10 NORMAL, 14 ALERT | missing=none; out_of_range=none",PASS,evidence/T06.txt
