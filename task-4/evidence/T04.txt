@@ -1,0 +1,13 @@
+Command: python -B task-3/run_tests.py
+Exit code: 0
+Output:
+T01 PASS | Normal input
+T02 PASS | Empty input
+T03 PASS | Out-of-range readings
+T04 PASS | Missing sample row
+T05 PASS | Missing reading value
+T06 PASS | Inclusive range boundaries
+6/6 validation cases passed.
+Expected: 6/6 validation cases passed.
+Observed: 6/6 validation cases passed.
+Result: PASS

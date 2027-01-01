@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Interface validation,exit 0 | 3/3 validation cases passed.,exit 0 | 3/3 validation cases passed.,PASS,evidence/T01.txt
+T02,Practice replay,"exit 0 | ACCEPT: 24 readings, 11 NORMAL, 13 ALERT | Task 2 baseline matches","exit 0 | ACCEPT: 24 readings, 11 NORMAL, 13 ALERT | Task 2 baseline matches",PASS,evidence/T02.txt
+T03,Firmware error handling and threshold boundary,exit 0 | 4/4 validation cases passed.,exit 0 | 4/4 validation cases passed.,PASS,evidence/T03.txt
+T04,Missing samples and range audit,exit 0 | 6/6 validation cases passed.,exit 0 | 6/6 validation cases passed.,PASS,evidence/T04.txt

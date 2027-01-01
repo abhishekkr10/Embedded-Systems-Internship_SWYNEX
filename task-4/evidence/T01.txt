@@ -1,0 +1,7 @@
+Command: python -B run_validation.py
+Exit code: 0
+Output:
+3/3 validation cases passed.
+Expected: 3/3 validation cases passed.
+Observed: 3/3 validation cases passed.
+Result: PASS

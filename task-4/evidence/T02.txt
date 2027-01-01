@@ -1,0 +1,7 @@
+Command: python -B task-2/simulate.py task-2/inputs/practice-data.csv --output task-4/output/sensor-states.csv
+Exit code: 0
+Output:
+ACCEPT: 24 readings, 11 NORMAL, 13 ALERT
+Expected: ACCEPT: 24 readings, 11 NORMAL, 13 ALERT | Task 2 baseline matches
+Observed: ACCEPT: 24 readings, 11 NORMAL, 13 ALERT | Task 2 baseline matches
+Result: PASS
